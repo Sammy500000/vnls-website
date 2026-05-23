@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MATRUSNEHA™ — Valencia Nutrition Ltd</title>
+  <meta name="description"
+    content="MATRUSNEHA™ by Valencia Nutrition — tailored pregnancy powders for enhanced maternal nutrition and cellular support." />
+  <meta name="theme-color" content="#0a0818" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet" />
+
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+</head>
+
+<body data-product="matrusneha" data-accent="#4d49d7" data-accent-rgb="77,73,215">
+
+  <!-- ═══ Animated Background Canvas ═══ -->
+  <canvas id="product-bg-canvas" aria-hidden="true"></canvas>
+
+  <!-- ═══ Floating Particles Layer ═══ -->
+  <div id="particles-layer" class="particles-layer" aria-hidden="true"></div>
+
+  <!-- ═══ Navbar ═══ -->
+  <header class="product-header" id="product-header">
+    <div class="product-header-inner">
+      <a href="/" class="product-logo" id="product-logo">
+        <img src="/VNLS LOGO.png" alt="Valencia Nutrition Ltd" class="product-logo-img" />
+        <span class="product-logo-text">Valencia<br />Nutrition</span>
+      </a>
+
+      <div class="product-header-right">
+        <nav class="product-nav">
+          <a href="/" class="product-nav-link">Our Products</a>
+          <a href="/" class="product-nav-link">Science</a>
+          <a href="/" class="product-nav-link">Explore</a>
+        </nav>
+
+        <button class="product-sound-toggle" id="product-sound-toggle" aria-label="Toggle sound">
+          <canvas class="product-sound-wave" id="product-sound-wave" width="36" height="20"></canvas>
+          <span class="product-sound-label">Sound</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ═══ Product Showcase ═══ -->
+  <main class="product-showcase">
+
+    <!-- Left Feature Cards -->
+    <div class="feature-column feature-left">
+      <div class="feature-card" data-card="1">
+        <h3 class="feature-title">Tailored Formulation</h3>
+        <p class="feature-desc">Precisely crafted pregnancy powders designed to meet the unique nutritional demands of each trimester.</p>
+      </div>
+      <div class="feature-card" data-card="2">
+        <h3 class="feature-title">Enhanced Absorption</h3>
+        <p class="feature-desc">Advanced bioavailability technology ensures maximum nutrient uptake at the cellular level.</p>
+      </div>
+      <div class="feature-card" data-card="3">
+        <h3 class="feature-title">Cellular Nourishment</h3>
+        <p class="feature-desc">Deep cellular-level hydration and nutrient delivery through osmotic balance technology.</p>
+      </div>
+    </div>
+
+    <!-- Center Product -->
+    <div class="product-center" id="product-center">
+      <div class="product-float" id="product-float">
+        <div class="product-glow"></div>
+        <img src="/products/prototype1.svg" alt="MATRUSNEHA™ Pregnancy Supplement" class="product-hero-img" id="product-hero-img" />
+        <div class="product-reflection"></div>
+      </div>
+      <h1 class="product-name">MATRUSNEHA<span class="product-tm">™</span></h1>
+      <p class="product-tagline">A Mother's Trust in Every Scoop</p>
+    </div>
+
+    <!-- Right Feature Cards -->
+    <div class="feature-column feature-right">
+      <div class="feature-card" data-card="4">
+        <h3 class="feature-title">Clean Ingredients</h3>
+        <p class="feature-desc">Zero artificial fillers. 100% biocompatible organic compounds sourced from certified origins.</p>
+      </div>
+      <div class="feature-card" data-card="5">
+        <h3 class="feature-title">Clinical Grade</h3>
+        <p class="feature-desc">Manufactured under pharmaceutical-grade GMP conditions with rigorous quality assurance.</p>
+      </div>
+      <div class="feature-card" data-card="6">
+        <h3 class="feature-title">Sustained Release</h3>
+        <p class="feature-desc">Time-release technology engineered for consistent, round-the-clock nutrient delivery to mother and baby.</p>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- ═══ CTA ═══ -->
+  <div class="product-cta-wrap">
+    <a href="#" class="product-cta" id="product-cta">
+      <span>Explore Product</span>
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+        <path d="M4 12L12 4M12 4H5M12 4V11" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+      </svg>
+    </a>
+  </div>
+
+  <script type="module" src="/src/product-page.js"></script>
+</body>
+
+</html>

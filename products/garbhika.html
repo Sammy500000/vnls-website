@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GARBHIKA™ — Valencia Nutrition Ltd</title>
+  <meta name="description"
+    content="GARBHIKA™ by Valencia Nutrition — advanced post-partum recovery and cognitive support for new mothers." />
+  <meta name="theme-color" content="#051218" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet" />
+
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+</head>
+
+<body data-product="garbhika" data-accent="#17a7ea" data-accent-rgb="23,167,234">
+
+  <!-- ═══ Animated Background Canvas ═══ -->
+  <canvas id="product-bg-canvas" aria-hidden="true"></canvas>
+
+  <!-- ═══ Floating Particles Layer ═══ -->
+  <div id="particles-layer" class="particles-layer" aria-hidden="true"></div>
+
+  <!-- ═══ Navbar ═══ -->
+  <header class="product-header" id="product-header">
+    <div class="product-header-inner">
+      <a href="/" class="product-logo" id="product-logo">
+        <img src="/VNLS LOGO.png" alt="Valencia Nutrition Ltd" class="product-logo-img" />
+        <span class="product-logo-text">Valencia<br />Nutrition</span>
+      </a>
+
+      <div class="product-header-right">
+        <nav class="product-nav">
+          <a href="/" class="product-nav-link">Our Products</a>
+          <a href="/" class="product-nav-link">Science</a>
+          <a href="/" class="product-nav-link">Explore</a>
+        </nav>
+
+        <button class="product-sound-toggle" id="product-sound-toggle" aria-label="Toggle sound">
+          <canvas class="product-sound-wave" id="product-sound-wave" width="36" height="20"></canvas>
+          <span class="product-sound-label">Sound</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ═══ Product Showcase ═══ -->
+  <main class="product-showcase">
+
+    <!-- Left Feature Cards -->
+    <div class="feature-column feature-left">
+      <div class="feature-card" data-card="1">
+        <h3 class="feature-title">Post-Partum Recovery</h3>
+        <p class="feature-desc">Targeted formulation supporting rapid maternal recovery with essential vitamins and minerals.</p>
+      </div>
+      <div class="feature-card" data-card="2">
+        <h3 class="feature-title">Cognitive Support</h3>
+        <p class="feature-desc">Nootropic compounds for enhanced mental clarity during the demanding early motherhood months.</p>
+      </div>
+      <div class="feature-card" data-card="3">
+        <h3 class="feature-title">Energy Restoration</h3>
+        <p class="feature-desc">Advanced mitochondrial support for sustained energy production and reduced fatigue.</p>
+      </div>
+    </div>
+
+    <!-- Center Product -->
+    <div class="product-center" id="product-center">
+      <div class="product-float" id="product-float">
+        <div class="product-glow"></div>
+        <img src="/products/prototype2.svg" alt="GARBHIKA™ Pregnancy Supplement" class="product-hero-img" id="product-hero-img" />
+        <div class="product-reflection"></div>
+      </div>
+      <h1 class="product-name">GARBHIKA<span class="product-tm">™</span></h1>
+      <p class="product-tagline">Strength for A Mother</p>
+    </div>
+
+    <!-- Right Feature Cards -->
+    <div class="feature-column feature-right">
+      <div class="feature-card" data-card="4">
+        <h3 class="feature-title">Hormonal Balance</h3>
+        <p class="feature-desc">Adaptogenic herbs and bioactive compounds to support natural hormonal equilibrium.</p>
+      </div>
+      <div class="feature-card" data-card="5">
+        <h3 class="feature-title">Purity Assured</h3>
+        <p class="feature-desc">Triple-filtered and lab-verified for absolute purity. Safe for nursing mothers.</p>
+      </div>
+      <div class="feature-card" data-card="6">
+        <h3 class="feature-title">Lactation Support</h3>
+        <p class="feature-desc">Galactagogue-enriched formula to promote healthy and abundant milk production.</p>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- ═══ CTA ═══ -->
+  <div class="product-cta-wrap">
+    <a href="#" class="product-cta" id="product-cta">
+      <span>Explore Product</span>
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+        <path d="M4 12L12 4M12 4H5M12 4V11" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+      </svg>
+    </a>
+  </div>
+
+  <script type="module" src="/src/product-page.js"></script>
+</body>
+
+</html>

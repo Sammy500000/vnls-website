@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Valencia Nutracare Life Sciences — Pioneering Nutritional Science</title>
+  <meta name="description"
+    content="Valencia Nutracare Life Sciences pioneers next-generation nutritional science, blending cutting-edge biotech with precision wellness solutions." />
+  <meta name="theme-color" content="#efefef" />
+
+  <!-- Preconnect for performance -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet" />
+
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+
+<body>
+
+  <!-- ═══ WebGL 3D Canvas (fixed background) ═══ -->
+  <canvas id="webgl-canvas" aria-hidden="true"></canvas>
+
+  <!-- ═══ Custom Cursor ═══ -->
+  <div id="custom-cursor" class="custom-cursor" aria-hidden="true">
+    <div class="cursor-dot"></div>
+    <div class="cursor-ring"></div>
+    <span class="cursor-label">View</span>
+  </div>
+
+  <!-- ═══ Header / Navigation ═══ -->
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <!-- Logo -->
+      <a href="#hero" class="logo" id="logo">
+        <img src="/VNLS LOGO.png" alt="Valencia Nutrition Ltd" class="logo-img" />
+        <!--<span class="logo-text">Valencia<br />Nutrition</span>-->
+      </a>
+
+      <!-- Header Right: Nav Links + Sound -->
+      <div class="header-right">
+        <nav class="header-nav" id="header-nav">
+          <a href="#hero" class="nav-link">Our Products</a>
+          <a href="#approach" class="nav-link">Science</a>
+          <a href="#featured-work" class="nav-link">Explore</a>
+        </nav>
+
+        <!-- Sound Toggle -->
+        <button class="sound-toggle" id="sound-toggle" aria-label="Toggle sound">
+          <canvas class="sound-wave" id="sound-wave" width="40" height="24"></canvas>
+          <span class="sound-label">Sound</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ═══ Main Scrollable Content ═══ -->
+  <main class="scroll-container" id="scroll-container">
+
+    <!-- ── HERO — Immersive Maternal Product Showcase ── -->
+    <section class="section hero" id="hero">
+
+
+
+      <div class="hero-text hero-text-tl">Lactation Support <br />Blend</div>
+      <div class="hero-text hero-text-tr">Tailored Pregnancy<br />Powders</div>
+      <div class="hero-text hero-text-bl">Supports Post-Partum<br />Recovery</div>
+      <div class="hero-text hero-text-br">A Mother's Trusted <br />Nutrition Companion</div>
+
+      <!-- Centered Floating Product Stage -->
+      <div class="hero-stage" id="hero-stage">
+        <!-- Product 1: MATRUSNEHA (Indigo) -->
+        <a href="/products/matrusneha.html" class="product-card" id="product-1" data-product="indigo">
+          <div>
+            <img src="/products/matrusneha_pic.png" alt="MATRUSNEHA™ Pregnancy Supplement" class="product-img" />
+            <div class="product-shine"></div>
+          </div>
+          <div class="product-shadow"></div>
+        </a>
+
+        <!-- Product 2: GARBHIKA (Azure) -->
+        <a href="/products/garbhika.html" class="product-card" id="product-2" data-product="azure">
+          <div>
+            <img src="/products/garbhika_pic.png" alt="GARBHIKA™ Pregnancy Supplement" class="product-img" />
+            <div class="product-shine"></div>
+          </div>
+          <div class="product-shadow"></div>
+        </a>
+      </div>
+
+      <!-- Central Label -->
+      <div class="hero-central-label">PRODUCTS</div>
+
+      <!-- Scroll Indicator -->
+      <div class="hero-scroll-indicator" id="scroll-indicator">
+        <div class="scroll-line"></div>
+        <span class="scroll-text">Scroll to explore</span>
+      </div>
+    </section>
+
+    <!-- ── SECTION 2: MATERNAL NUTRITION INTRODUCTION ── -->
+    <section class="section nutrition-intro" id="nutrition-intro">
+      <div class="glass-metric-card">
+        <div class="section-grid">
+          <div class="nutrition-intro-left">
+            <span class="section-label" data-animate>The Gap</span>
+            <h2 class="section-title" data-animate>
+              <span class="title-line"><span class="title-word" data-animate>Addressing the</span></span>
+              <span class="title-line"><span class="title-word accent" style="padding-bottom: 10px"
+                  data-animate>maternal nutrition gap</span></span>
+            </h2>
+            <p class="approach-text" data-animate>
+              In Tier 3 and 4 India, the journey to motherhood is often shadowed by nutritional scarcity. At VNLS, we're
+              bridging a vital human need with the help of essential nutrients.
+            </p>
+          </div>
+          <div class="nutrition-intro-right">
+            <div class="glass-metrics-grid">
+              <div class="glass-metric-card" data-animate style="background-color: #F0E4F7;">
+                <span class="metric-number" style="color: #652E9C;">50%+</span>
+                <span class="metric-label" style="color: #727279;">Pregnant women in India are anemic</span>
+              </div>
+              <div class="glass-metric-card" data-animate style="background-color: #F0E4F7;">
+                <span class="metric-number" style="color: #652E9C;">35%</span>
+                <span class="metric-label" style="color: #727279;">Babies born with low birth weight</span>
+              </div>
+              <div class="glass-metric-card glass-metric-card--wide" data-animate style="background-color: #F0E4F7;">
+                <span class="metric-number" style="color: #652E9C;">2,50,00,000</span>
+                <span class="metric-label" style="color: #727279;">Annual Pregnancies in India</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── SECTION 3: WHY WE EXIST — Scroll-driven narrative ── -->
+    <section class="section why-we-exist" id="why-we-exist">
+      <div class="narrative-sticky">
+        <div class="narrative-statement" data-narrative="0">
+          Why should good maternal nutrition feel out of reach for so many mothers?
+        </div>
+        <div class="narrative-statement" data-narrative="1">
+          As we researched, and learned, we realized every mother’s journey is different.
+        </div>
+        <div class="narrative-statement" data-narrative="2">
+          That’s what inspired us to create thoughtful nutrition solutions for a healthier motherhood.
+        </div>
+        <div class="narrative-cta" data-narrative="cta" style="padding-top: 300px;">
+          <a href="#hero" class="btn btn-primary">
+            <span>Know More</span>
+            <svg class="btn-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2">
+              <path d="M7 17L17 7M17 7H7M17 7v10" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── SECTION 4: GROUND REALITY ── -->
+    <section class="section ground-reality" id="ground-reality" style="margin-top: -150px;">
+      <div class="section-grid">
+        <div class="ground-reality-visual" data-animate>
+          <!-- Placeholder for image/video — replace with actual asset later -->
+          <div class="visual-placeholder">
+            <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"
+              opacity="0.3">
+              <rect x="3" y="3" width="18" height="18" rx="2" />
+              <circle cx="8.5" cy="8.5" r="1.5" />
+              <path d="M21 15l-5-5L5 21" />
+            </svg>
+          </div>
+        </div>
+        <div class="ground-reality-content">
+          <span class="section-label" data-animate>Field Research</span>
+          <h2 class="section-title" data-animate>
+            <span class="title-line"><span class="title-word" data-animate>Ground Reality:</span></span>
+            <span class="title-line"><span class="title-word accent" data-animate>The Survey</span></span>
+          </h2>
+          <div class="ground-reality-stat" data-animate>
+            <span class="stat-number">2000+</span>
+            <span class="stat-label">Mothers Interviewed</span>
+          </div>
+          <p class="approach-text" data-animate>
+            Real voices, real data. We went to the heart of rural and semi-urban India to understand why
+            current nutrition plans were being abandoned.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── SECTION 5: RESEARCH + FORMULATION ── -->
+    <section class="section research" id="research" style="margin-top: -150px; margin-left: 20px;margin-right: 20px;">
+      <div class="section-grid">
+        <div class="research-left glass-metric-card">
+          <h2 class="section-title" data-animate>
+            <span class="title-line"><span class="title-word" data-animate style="font-size: 7vw;">Trusted</span></span>
+            <span class="title-line"><span class="title-word accent" data-animate
+                style="font-size: 7vw;">Research</span></span>
+          </h2>
+          <div class="research-metrics">
+            <div class="stat" data-animate>
+              <span class="stat-number">28+</span>
+              <span class="stat-label">Experts Consulted</span>
+            </div>
+            <div class="stat" data-animate>
+              <span class="stat-number">16+</span>
+              <span class="stat-label">Trials Conducted</span>
+            </div>
+          </div>
+        </div>
+        <div class="research-right" style="padding-top: 50px;">
+          <span class="section-label" data-animate>Our Science</span>
+          <h3 class="research-subtitle" data-animate>How We Formulate</h3>
+          <p class="approach-text" data-animate>
+            We combine traditional wisdom with modern clinical validation.
+            Real ingredients sourced responsibly and balanced specifically for the Indian biological profile.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── SECTION 6: PRODUCT DIFFERENTIATION ── -->
+    <section class="section differentiation" id="differentiation">
+      <div class="differentiation-header">
+        <h2 class="section-title" data-animate>
+          <span class="title-line"><span class="title-word" data-animate>What</span></span>
+          <span class="title-line"><span class="title-word accent" data-animate
+              style="padding-bottom: 15px;">Changed</span></span>
+        </h2>
+        <p class="approach-text differentiation-sub" data-animate>
+          Our research led to a fundamental shift in our approach.
+          We moved from "one size fits all" to trimester-specific formulations.
+        </p>
+      </div>
+      <div class="diff-cards">
+        <div class="glass-metric-card diff-card" data-animate>
+          <h4 class="diff-card-title">Tailored Formulations</h4>
+          <p class="diff-card-desc">Precise nutrition ratios tailored to the biological milestones of each pregnancy
+            stage.</p>
+        </div>
+        <div class="glass-metric-card diff-card" data-animate>
+          <h4 class="diff-card-title">Premium Range</h4>
+          <p class="diff-card-desc">Enriched with bio-available trace minerals and holistic Ayurvedic extracts.</p>
+        </div>
+        <div class="glass-metric-card diff-card" data-animate>
+          <h4 class="diff-card-title">Standard Range</h4>
+          <p class="diff-card-desc">High-impact, accessible nutrition designed specifically for underserved mothers
+            across India.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── SECTION 7: VIDEO ── -->
+    <section class="section showreel" id="showreel">
+      <div class="showreel-wrapper">
+        <div class="showreel-card" id="showreel-card">
+          <div class="showreel-visual">
+            <div class="showreel-canvas-container" id="showreel-3d"></div>
+            <div class="showreel-overlay">
+              <span class="showreel-play">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                  <path d="M8 5.14v13.72a1 1 0 001.5.86l11.24-6.86a1 1 0 000-1.72L9.5 4.28a1 1 0 00-1.5.86z"
+                    fill="currentColor" />
+                </svg>
+              </span>
+              <span class="showreel-label">Watch Video</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── SECTION 8: FEATURED BLOGS ── -->
+    <section class="section featured-work" id="featured-work">
+      <div class="section-header">
+        <div class="section-header-row">
+          <span class="section-label" data-animate>Featured</span>
+          <a href="#" class="view-all-link" data-animate>View all blogs</a>
+        </div>
+      </div>
+      <div class="work-grid" id="work-grid">
+        <!-- Blog cards injected by JS (3 only) -->
+      </div>
+    </section>
+
+    <!-- ── FOOTER ── -->
+    <footer class="site-footer" id="site-footer">
+      <div class="footer-inner">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <img src="/VNLS LOGO.png" alt="Valencia Nutrition Ltd" class="logo-img large" />
+            <p class="footer-tagline">A subsidiary of Valencia Nutrition Ltd.</p>
+          </div>
+          <div class="footer-columns">
+            <div class="footer-col">
+              <h4 class="footer-heading">Navigation</h4>
+              <ul class="footer-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#approach">Approach</a></li>
+                <li><a href="#featured-work">Work</a></li>
+                <li><a href="#cta">Contact</a></li>
+              </ul>
+            </div>
+            <div class="footer-col">
+              <h4 class="footer-heading">Connect</h4>
+              <ul class="footer-links">
+                <li><a href="#">LinkedIn</a></li>
+                <li><a href="#">Instagram</a></li>
+                <li><a href="#">X / Twitter</a></li>
+                <li><a href="#">YouTube</a></li>
+              </ul>
+            </div>
+            <div class="footer-col">
+              <h4 class="footer-heading">Legal</h4>
+              <ul class="footer-links">
+                <li><a href="#">Privacy Policy</a></li>
+                <li><a href="#">Terms of Use</a></li>
+                <li><a href="#">Cookie Settings</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p class="footer-copy">&copy; 2026 Valencia Nutrition Ltd. All rights reserved.</p>
+          <p class="footer-credit">Crafted with precision.</p>
+        </div>
+      </div>
+    </footer>
+
+  </main>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>
